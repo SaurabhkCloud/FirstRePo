@@ -1,4 +1,4 @@
 My name is Saurabh.
 This file is for GitHub update.
-I pursing bachelor of Computer Applications from Indira Gandhi National Open University.
+I pursing bachelor of Computer Applications from Indira Gandhi National University.
 Cloud Infrastructure with devOps.
